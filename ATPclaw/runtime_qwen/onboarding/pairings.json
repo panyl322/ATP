@@ -1,0 +1,36 @@
+{
+  "sessions": {
+    "F3DGJ5U2": {
+      "client_name": "family-pc",
+      "agent_id": "family-pc@home-atp.local",
+      "bind_sid": true,
+      "allowed_actions": [
+        "system_info",
+        "model_infer",
+        "event.subscribe",
+        "event.poll",
+        "server.status"
+      ],
+      "created_at": "2026-04-01T13:38:09.215443Z",
+      "expires_at": "2026-04-10T03:23:09.215347Z",
+      "expires_at_ts": 1775791389.2153473
+    }
+  },
+  "rolling_code": {
+    "pairing_code": "179079",
+    "created_at": "2026-04-02T07:58:10.840064Z",
+    "expires_at": "2026-04-02T08:08:10.840045Z",
+    "expires_at_ts": 1775117290.840045,
+    "bind_sid": true,
+    "allowed_actions": [
+      "system_info",
+      "model_infer",
+      "message.send",
+      "message.poll",
+      "event.subscribe",
+      "event.poll",
+      "server.status"
+    ]
+  },
+  "tokens": {}
+}

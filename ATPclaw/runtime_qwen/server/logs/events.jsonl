@@ -1,0 +1,5 @@
+{"timestamp": "2026-04-01T12:55:12.723782Z", "event_type": "unauthorized_agent", "agent_id": "family-pc@home-atp.local", "source": "210.41.102.14"}
+{"timestamp": "2026-04-02T07:54:27.253507Z", "event_type": "agent_blocked", "agent_id": "{\"text\":\"这是一条异步消息测试\"}", "reason": "Agent ID 格式不合法", "ttl": 600}
+{"timestamp": "2026-04-02T07:54:48.991700Z", "event_type": "signature_failed", "agent_id": "panyl@home-atp.local", "source": "210.41.99.233"}
+{"timestamp": "2026-04-02T07:55:03.841730Z", "event_type": "replay_detected", "agent_id": "panyl@home-atp.local", "source": "210.41.99.233", "nonce": "2040c684f7389025ebfef4fd6bf27dd2"}
+{"timestamp": "2026-04-02T07:55:33.685784Z", "event_type": "source_blocked", "source": "210.41.99.233", "reason": "一分钟内重复 Payload 次数过多", "ttl": 600}

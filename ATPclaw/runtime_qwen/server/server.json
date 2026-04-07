@@ -1,0 +1,58 @@
+{
+  "domain": "home-atp.local",
+  "host": "0.0.0.0",
+  "public_host": "210.41.99.233",
+  "public_host_mode": "auto",
+  "port": 7443,
+  "agent_id": "server@home-atp.local",
+  "sender_sid": "S-1-5-21-1399285285-1387122866-1313270779-1001",
+  "private_key_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\keys\\atp-private.pem",
+  "public_key_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\keys\\atp-public.pem",
+  "tls": {
+    "cert_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\tls\\server-cert.pem",
+    "key_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\tls\\server-key.pem"
+  },
+  "provider": {
+    "type": "qwen_bailian",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "model": "qwen-plus",
+    "api_key_env": "DASHSCOPE_API_KEY",
+    "timeout_seconds": 30
+  },
+  "capabilities": [
+    "message",
+    "request-response",
+    "event-subscription",
+    "https",
+    "json",
+    "ed25519",
+    "local-discovery",
+    "home-ats-atk"
+  ],
+  "discovery": {
+    "service": "_atp._tcp.local",
+    "record_name": "_atp.home-atp.local",
+    "udp_port": 7444,
+    "path": "/.well-known/atp/v1/discovery"
+  },
+  "auth": {
+    "ats_path": "/.well-known/atp/v1/ats",
+    "atk_path": "/.well-known/atp/v1/atk/default",
+    "atk_selector": "default",
+    "atk_key_id": "default.atk._atp.home-atp.local"
+  },
+  "security": {
+    "whitelist_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\security\\whitelist.json",
+    "blacklist_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\security\\blacklist.json",
+    "event_log_file": "C:\\project\\ATPclaw\\runtime_qwen\\server\\logs\\events.jsonl",
+    "replay_ttl_seconds": 300,
+    "clock_skew_seconds": 300,
+    "max_parallel_per_source": 5,
+    "max_connects_per_minute": 20,
+    "max_identical_payloads_per_minute": 10,
+    "max_bootstrap_attempts_per_minute": 12,
+    "bootstrap_failures_before_block": 5,
+    "temp_block_seconds": 600,
+    "signature_failures_before_block": 3
+  }
+}

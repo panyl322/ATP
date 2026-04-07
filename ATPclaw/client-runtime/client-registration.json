@@ -1,0 +1,14 @@
+{
+  "agent_id": "panyl@home-atp.local",
+  "sender_sid": "S-1-5-21-1399285285-1387122866-1313270779-1001",
+  "allowed_actions": [
+    "system_info",
+    "model_infer",
+    "message.send",
+    "message.poll",
+    "event.subscribe",
+    "event.poll",
+    "server.status"
+  ],
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA5mid7dW978EOpfIDxCzb/dtuV25xVpiAwDB24Zangeg=\n-----END PUBLIC KEY-----\n"
+}

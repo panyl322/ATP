@@ -1,0 +1,16 @@
+{
+  "agent_id": "panyl@home-atp.local",
+  "sender_sid": "S-1-5-21-1399285285-1387122866-1313270779-1001",
+  "private_key_file": "keys/atp-private.pem",
+  "server_public_key_file": "server/server-public.pem",
+  "server_ca_file": "server/server-cert.pem",
+  "auto_discovery": true,
+  "discovery_udp_port": 7444,
+  "server_base_url": "https://210.41.99.233:7443",
+  "server_domain": "home-atp.local",
+  "server_endpoint": "https://210.41.99.233:7443/.well-known/atp/v1/message",
+  "discovery_endpoint": "https://210.41.99.233:7443/.well-known/atp/v1/discovery",
+  "capabilities_endpoint": "https://210.41.99.233:7443/.well-known/atp/v1/capabilities",
+  "ats_url": "https://210.41.99.233:7443/.well-known/atp/v1/ats",
+  "atk_url": "https://210.41.99.233:7443/.well-known/atp/v1/atk/default"
+}
